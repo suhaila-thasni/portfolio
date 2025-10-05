@@ -1,0 +1,308 @@
+        *{  
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif; 
+
+        }
+
+
+
+        h1{
+            padding: 20px;
+            color: lightslategray;
+            font-family:cursive;
+
+
+        }
+      
+
+
+
+        h2{
+            color: lightslategray;
+            text-align: center;
+            font-family:cursive;
+            
+            
+        }
+       
+
+
+
+        h3 {
+             font-family:cursive;
+             /* color: black; */
+             color:  #34495E;
+            
+        }
+       
+
+
+        p {
+            /* color: black; */
+             color:  #34495E;
+            font-family:cursive;
+            
+           
+            
+        }
+       
+
+        .container {    
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            height: 100%;
+            background-color: black;
+
+        }
+
+        .header { 
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            height: 10vh;
+            background-color:  #34495E;
+            z-index: 1000;;
+            box-shadow: 10px 5px 5px black;
+
+            justify-content: space-between;
+            justify-content: center; 
+            align-items: center;     
+            color: lightslategray;
+            position: sticky;
+            top: 0;
+            transition: transform 0.9s ease-in-out, box-shadow 0s ease-in-out;
+            border-radius: 10px;
+
+        }
+
+        .header:hover { 
+            transform: scale(1.05);
+            box-shadow: 5px 5px 10px black;
+        }
+
+
+
+        .nav_links {    
+            width: 100px;
+            height: 0px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ECF0F1;
+            text-decoration: none; 
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .nav_links:hover { 
+            color: #BDC3C7 ;
+        }
+
+        .content {  
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            height: 100%;
+           
+            background-color: lightslategray;
+            gap: 50px;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .profile {   
+            width: 100vw;
+            height: 50vh;
+            background-color:lightslategray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+        }
+
+        .about {   
+            width: 1100px;
+            height: 100%;
+            background-color:  #34495E;            
+            display: flex;
+       
+            flex-direction: column; 
+            justify-content: center;
+            align-items: center;
+            margin: 50px;
+            padding: 100px;
+             transition: transform 0.9s ease-in-out, box-shadow 0s ease-in-out;
+             position: relative;
+             top: 20px;
+                border-radius: 10px;
+                box-shadow: 10px 5px 5px black;
+
+
+        }
+
+        .about:hover{
+             transform: scale(1.05);
+            box-shadow: 5px 5px 10px black;
+        }
+
+
+        
+
+
+        .img {   
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+           box-shadow: 10px 5px 5px black;
+            object-fit: cover;  
+            border: 1px solid lightslategray;
+             transition: transform 0.9s ease-in-out, box-shadow 0s ease-in-out;
+
+
+        }
+        .img:hover{
+             transform: scale(1.05);
+            box-shadow: 5px 5px 10px black;
+        }
+
+
+        
+
+        .skill {   
+            background-color: #34495E;        
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;   
+            gap: 20px; 
+
+            width: 1100px;
+            height: 100%;                 
+            margin: 50px;
+            padding: 90px;
+            transition: transform 0.9s ease-in-out, box-shadow 0s ease-in-out;
+            
+                border-radius: 10px;
+                box-shadow: 10px 5px 5px black;
+
+        }
+       
+
+        .mern_box { 
+            background-color: lightslategray;         
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            
+            padding: 30px;
+            width: 220px;
+            height: 280px;
+            box-shadow: 10px 5px 5px black;
+             transition: transform 0.9s ease-in-out, box-shadow 0s ease-in-out;
+        }
+         .mern_box:hover{
+             transform: scale(1.15);
+            box-shadow: 5px 5px 40px black;
+        }
+        
+
+        .contact {
+            width: 1100px;
+            height: 100%;
+            border-radius: 10px;
+            padding: 130px;
+             background-color: #34495E;
+             position: relative;
+             bottom: 20px;
+             box-shadow: 10px 5px 5px black;
+        }
+
+        form {  
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+
+            flex-direction: column; 
+
+            gap: 15px;
+        }
+
+
+        input,
+        textarea { 
+            padding: 12px;
+            color: #ECF0F1;
+            border: 1px solid lightslategray;
+            border-radius: 40px;
+            box-shadow: 10px 5px 5px black;
+            font-size: 16px;
+            transition: transform 0.9s ease-in-out, box-shadow 0s ease-in-out;
+       }
+       input:hover{
+             transform: scale(1.05);
+            box-shadow: 5px 5px 40px black;
+        }
+       
+       textarea:hover{
+             transform: scale(1.05);
+            box-shadow: 5px 5px 40px black;
+        }
+
+       
+
+        button {    
+            background: lightslategray;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 40px;
+            font-size: 18px;
+            cursor: pointer;
+             transition: transform 0.9s ease-in-out, box-shadow 0s ease-in-out;
+             box-shadow: 10px 5px 5px black;
+
+        }
+
+        button:hover {  
+             transform: scale(1.05);
+            box-shadow: 5px 5px 10px black;
+        }
+
+    
+
+
+        
+
+
+        
+
+       footer { 
+            background-color: #34495E;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            box-shadow: 10px 5px 5px black;
+
+        } 
+
+
+        @media (max-width: 768px) { 
+
+            header,
+            img,
+            .about,
+            .skill,
+            .mern_box {
+                width: 220px;
+
+            }
+
+        }
